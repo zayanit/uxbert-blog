@@ -1,4 +1,6 @@
-## Installation Instractions
+See the [contributor guide](CONTRIBUTING.md) for local setup, testing, and pull requests.
+
+## Installation Instructions
 
 
 ### 1. Clone the project
